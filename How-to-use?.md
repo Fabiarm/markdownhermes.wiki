@@ -1,5 +1,5 @@
 ## Overview
-Convert Visual Studio generated XML Comment XML files (using dll file) into flavoured MarkDown. Allows to mark class, interface, struct, method, field, property using __[Documented]__ attribute. To ignore use __[IgnoredDocs]__
+Convert Visual Studio generated XML Comment files (using dll file) into flavoured MarkDown. Allows to mark class, interface, struct, method, field, property using __[Documented]__ attribute. To ignore use __[IgnoredDocs]__
 
 ## Installation
 * Install nuget package *MarkDown.Hermes* in the *NuGet* gallery (https://www.nuget.org)
