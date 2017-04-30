@@ -35,7 +35,7 @@ Example:
 * Build project
 * Find *.md files with documentation in the folder [Docs]
 
-Example: File __ITestInterface.md__
+Example: Created file __ITestInterface.md__
 
 ### public interface ITestInterface
 __Namespace__: MarkDown.TestLibrary
